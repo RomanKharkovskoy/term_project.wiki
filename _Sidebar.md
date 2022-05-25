@@ -1,4 +1,4 @@
-**Кто мы?**
+**Что это такое?**
 
 * [Home](https://github.com/rrrrrroman/term_project/wiki)
 
