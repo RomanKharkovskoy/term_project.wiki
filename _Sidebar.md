@@ -1,10 +1,12 @@
-**Вступительное слово**
+**Кто мы**
 
 * [Home](https://github.com/rrrrrroman/term_project/wiki)
 
-**Рабочие инструменты проекта**
+**Как это работает?**
 
 * [Алгоритм распознавания лиц](https://github.com/rrrrrroman/term_project/wiki/Алгоритм-распознавания-лиц)
+ 
+**Чем мы пользовались**
 
 * [База данных sqlite3](https://github.com/rrrrrroman/term_project/wiki/База-данных-sqlite3)
 
